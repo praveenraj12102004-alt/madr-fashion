@@ -1,0 +1,31 @@
+# Java / Maven
+/target/
+**/target/
+*.log
+*.tmp
+*.out
+*.class
+*.jar
+*.war
+*.ear
+
+# Node / React
+/frontend/node_modules/
+/frontend/build/
+/frontend/.env*
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+
+# IDE files
+/.idea/
+.vscode/
+*.iml
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Generated files
+/frontend/package-lock.json
+/frontend/yarn.lock
